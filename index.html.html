@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rushikesh Shinde – UiPath RPA Developer</title>
+<meta name="claude:search" content="Portfolio website of a UiPath RPA developer in India. Shows skills in UiPath, REFramework, SAP and Excel automation, Power Automate and production support, with projects, a production failure playbook and contact details. Looks like a developer portfolio with a short UiPath reference panel next to the introduction.">
+<meta name="description" content="UiPath RPA Developer portfolio: REFramework, SAP automation, Excel automation, Power Automate and production support.">
+<meta property="og:title" content="Rushikesh Shinde – UiPath RPA Developer">
+<meta property="og:description" content="I build automations and keep them reliable in production.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --ink:#14203a; --muted:#56627a; --line:#d9deea;
+  --accent:#d9560f; --ok:#16845a; --bad:#c23b3b; --log:#0f1a30; --logink:#d6def0;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"IBM Plex Serif",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1426; --surface:#131d33; --ink:#e8edf8; --muted:#9aa7c2; --line:#25324f;
+    --accent:#ff7a33; --ok:#3ccf92; --bad:#ff6b6b; --log:#080f1d; --logink:#d6def0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0c1426; --surface:#131d33; --ink:#e8edf8; --muted:#9aa7c2; --line:#25324f;
+  --accent:#ff7a33; --ok:#3ccf92; --bad:#ff6b6b; --log:#080f1d; --logink:#d6def0;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:20px 0;font-size:15px}
+nav .brand{font-weight:600;margin-right:auto;color:var(--ink);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.theme{background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:4px 10px;font:inherit;font-size:14px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center;padding:40px 0 70px}
+h1{font:600 clamp(34px,5.2vw,54px)/1.12 var(--serif);margin:0 0 18px;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:30em;margin:0 0 24px}
+.status{display:inline-block;font:500 14px var(--mono);border:1px solid var(--ok);color:var(--ok);border-radius:99px;padding:3px 12px;margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:500;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{color:var(--accent)}
+.log{background:var(--log);color:var(--logink);border-radius:10px;padding:16px 18px 18px;font:400 13.5px/1.75 var(--mono);box-shadow:0 0 0 1px var(--line);min-height:330px}
+.log header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:#8d9bbb;font-size:12.5px}
+.log button{background:none;border:1px solid #3a4a6e;color:#aab7d6;border-radius:5px;font:inherit;padding:2px 9px;cursor:pointer}
+.log .l{display:block;white-space:pre-wrap;word-break:break-word}
+.log dl{margin:0;font-family:var(--sans);font-size:15px;line-height:1.5}.log dt{color:#ff9a5c;font-family:var(--mono);font-size:13.5px;margin-top:12px}.log dd{margin:2px 0 0;color:var(--logink)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(26px,3.6vw,34px)/1.2 var(--serif);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 30px;max-width:38em}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px 40px}
+.skills h3{font:600 17px var(--sans);margin:0 0 8px}
+.skills ul{margin:0;padding:0;list-style:none;color:var(--muted)}
+.skills li{padding:3px 0}
+.proj{display:grid;grid-template-columns:200px 1fr;gap:10px 36px;padding:26px 0;border-bottom:1px solid var(--line)}
+.proj:last-child{border-bottom:0}
+.proj h3{font:600 20px/1.3 var(--serif);margin:0}
+.proj .tools{font:400 13.5px var(--mono);color:var(--muted)}
+.proj p{margin:0 0 8px}
+.proj b{font-weight:600}
+details{border-top:1px solid var(--line);padding:2px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font:500 20px var(--mono)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--muted);max-width:44em}
+details p b{color:var(--ink)}
+.flow{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 26px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.flow div{flex:1 1 200px;padding:16px 18px;background:var(--surface);border-right:1px solid var(--line)}
+.flow div:last-child{border-right:0}
+.flow strong{display:block;margin-bottom:4px}
+.flow span{color:var(--muted);font-size:15px}
+.exc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 36px}
+.exc p{margin:0;color:var(--muted)}
+.exc b{color:var(--ink)}
+.tl{margin:0;padding:0;list-style:none;border-left:2px solid var(--line)}
+.tl li{padding:0 0 26px 24px;position:relative}
+.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.tl h3{font:600 18px var(--sans);margin:0}
+.tl .when{font:400 13.5px var(--mono);color:var(--muted)}
+.tl ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.contact a.big{font:600 clamp(22px,3.4vw,30px) var(--serif)}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px}
+footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:16px}
+  .proj{grid-template-columns:1fr}
+  .flow div{border-right:0;border-bottom:1px solid var(--line)}
+  .flow div:last-child{border-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#top">Rushikesh Shinde</a>
+  <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#playbook">Production playbook</a><a href="#reframework">REFramework</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  <button class="theme" id="themeBtn" type="button" aria-label="Switch light or dark theme">Theme</button>
+</nav>
+
+<div class="hero" id="top">
+  <div>
+    <span class="status">Open to roles from April 2027</span>
+    <h1>I build UiPath automations and keep them running in production.</h1>
+    <p class="lede">UiPath RPA developer in Pune, India. I build and enhance automations with UiPath Studio and REFramework, migrate older workflows to newer versions, and run bots in production through Orchestrator, including finding the root cause when a job fails.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:rushikeshrs2002@gmail.com">Email me</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+    </div>
+  </div>
+  <div class="log" aria-label="UiPath in brief">
+    <header><span>UiPath in brief</span></header>
+    <dl>
+      <dt>Studio</dt><dd>Where workflows are designed, built and debugged.</dd>
+      <dt>Orchestrator</dt><dd>Deploys, schedules and monitors bots, and keeps queues, assets and logs in one place.</dd>
+      <dt>REFramework</dt><dd>A ready template that handles setup, transactions, retries and clean-up.</dd>
+      <dt>Queues</dt><dd>Hold work items so a job can be split across robots and retried safely.</dd>
+      <dt>Assets</dt><dd>Store credentials and settings outside the workflow.</dd>
+      <dt>Document Understanding</dt><dd>Reads data from invoices and other documents.</dd>
+    </dl>
+  </div>
+</div>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">What I use day to day, and what I’m building up.</p>
+  <div class="skills">
+    <div><h3>UiPath</h3><ul><li>UiPath Studio and Orchestrator</li><li>REFramework</li><li>Queues and Assets</li><li>IDP and Document Understanding</li><li>Exception handling and logging</li></ul></div>
+    <div><h3>Automation work</h3><ul><li>Web automation</li><li>Excel automation</li><li>Email automation</li><li>Automation migration</li><li>Production support and root cause analysis</li></ul></div>
+    <div><h3>Learning</h3><ul><li>Microsoft Power Automate</li><li>Python</li><li>Agentic AI and intelligent automation</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="sub">Company and client details are left out on purpose.</p>
+  <div class="proj">
+    <div><h3>Invoice Processing Bot</h3><div class="tools">UiPath, REFramework, Orchestrator queues</div></div>
+    <div>
+      <p><b>What it does.</b> A practice project built on the Dispatcher and Performer model. The dispatcher reads invoices and adds them as queue items. The performer picks each one up, validates the data and processes it.</p>
+      <p><b>What I focused on.</b> Business and system exceptions handled separately, retry logic, clear logs, and settings kept in the Config file.</p>
+    </div>
+  </div>
+  <div class="proj">
+    <div><h3>Invoice Processing and SAP Posting Automation</h3><div class="tools">UiPath, web automation, SAP, Excel</div></div>
+    <div>
+      <p><b>What it does.</b> An end-to-end automation that downloads invoices from multiple web portals, validates the invoice data and posts the invoices into SAP, which reduces manual effort and improves accuracy.</p>
+      <p><b>My part.</b> Exception handling, logging and production support, so the automation keeps running reliably.</p>
+    </div>
+  </div>
+  <div class="proj">
+    <div><h3>UiPath Automation Migration and Enhancement</h3><div class="tools">UiPath Studio, Orchestrator, queues</div></div>
+    <div>
+      <p><b>What it was.</b> Migrated workflows from UiPath v18.x to v23.10 for two custom business applications, keeping them compatible and performing well.</p>
+      <p><b>What I did.</b> Added queue-based transaction processing, optimised workflows and improved exception handling. Supported UAT, hypercare and production deployment, and resolved migration issues.</p>
+    </div>
+  </div>
+</section>
+
+<section id="playbook">
+  <h2>Production playbook</h2>
+  <p class="sub">Five reasons UiPath bots fail in production, and how I troubleshoot each one.</p>
+  <details><summary>Website selector changes</summary><p>A website update changes element attributes and the selector stops matching. <b>Fix:</b> use stable attributes, dynamic selectors and anchors instead of fragile ones, and validate the element before acting on it.</p></details>
+  <details><summary>SAP screen changes</summary><p>New layouts, fields or transaction screens break the steps. <b>Fix:</b> validate that the expected UI elements exist, then update selectors and test the transaction end to end.</p></details>
+  <details><summary>Application timeouts</summary><p>Slow responses or long processing make activities time out. <b>Fix:</b> use reliable wait conditions rather than fixed delays, and set sensible timeout values.</p></details>
+  <details><summary>Credential and session issues</summary><p>Expired credentials, dropped sessions or an unavailable robot session stop the job. <b>Fix:</b> verify credentials and assets, check robot connectivity, and review the session configuration.</p></details>
+  <details><summary>Unexpected data or Excel changes</summary><p>Missing values, renamed columns or wrong formats break the workflow. <b>Fix:</b> validate input early, raise a business exception for bad data, and log exactly which record failed.</p></details>
+</section>
+
+<section id="reframework">
+  <h2>REFramework in four states</h2>
+  <p class="sub">How a transaction moves through the framework.</p>
+  <div class="flow">
+    <div><strong>Init</strong><span>Read the Config file, open applications and log in.</span></div>
+    <div><strong>Get transaction data</strong><span>Fetch the next queue item.</span></div>
+    <div><strong>Process transaction</strong><span>Run the business steps for that item.</span></div>
+    <div><strong>End process</strong><span>Close applications and finish the run.</span></div>
+  </div>
+  <div class="exc">
+    <p><b>Business exception.</b> The data is the problem, for example a missing invoice number. The item is marked failed and the bot moves on without retrying.</p>
+    <p><b>System exception.</b> The environment is the problem, for example a timeout. The applications are reset and the item is retried up to the limit in the Config file.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">Where I work now.</p>
+  <ul class="tl">
+    <li><h3>RPA Developer, PDB Technologies &amp; Solutions Pvt. Ltd.</h3><div class="when">Feb 2025 to present</div>
+      <ul><li>Develop and enhance UiPath workflows in Studio, following RPA best practices and business requirements.</li><li>Contributed to automation migration projects by modifying workflows, validating them and supporting deployments.</li><li>Work with REFramework, web, Excel and email automation, DataTables and exception handling.</li><li>Work with cross-functional teams through development, testing, UAT, deployment and production support.</li><li>Monitor bot runs in Orchestrator, analyse logs, find root causes and resolve production incidents.</li></ul></li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul class="tl">
+    <li><h3>Bachelor of Engineering (B.E.)</h3><div class="when">Jun 2020 to Jun 2024</div><ul><li>PDEA’s College of Engineering, Manjari, Pune. CGPA 8.09.</li></ul></li>
+    <li><h3>Higher Secondary Certificate (HSC)</h3><div class="when">Mar 2018 to Mar 2020</div><ul><li>Sadguru Gadage Maharaj College, Vidyanagar, Karad. 71%.</li></ul></li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p class="sub">I’m serving my notice period and open to UiPath and RPA developer roles. Referrals and messages are welcome.</p>
+  <a class="big" href="mailto:rushikeshrs2002@gmail.com">rushikeshrs2002@gmail.com</a>
+</section>
+<footer>© 2026 Rushikesh Shinde</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('themeBtn');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
